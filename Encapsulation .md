@@ -33,7 +33,7 @@ class Rectangle:
         print("Breadth:",self.__breadth)
 r=Rectangle(10,5)
 r.display()
-
+~~~
 ## Output
 <img width="806" height="227" alt="image" src="https://github.com/user-attachments/assets/9094a3cd-41e2-4cec-b2fa-1dc9d5e01a6d" />
 
